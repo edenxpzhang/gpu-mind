@@ -17,20 +17,55 @@ pkg/
 .vscode/
 .idea/
 *.swp
+*.swo
 .DS_Store
+Thumbs.db
+Desktop.ini
 
 # Logs
 *.log
 npm-debug.log*
 pnpm-debug.log*
+yarn-debug.log*
+yarn-error.log*
 
 # Env
 .env
 .env.local
+.env.development
+.env.production
+
+# Build artifacts
+coverage/
+.nyc_output/
+.eslintcache
+
+# Vite
+node_modules/.vite/
+
+# TypeScript
+*.tsbuildinfo
+
+# Temporary files
+*.tmp
+*.bak
+*.cache
+
+# OS
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
 
 # XMind conversion artifacts
 examples/data/xmind-extracted/
 examples/data/xmind-tree.json
+examples/data/*.xmind.zip
 
 # Playground public (served by Vite, commit the tree JSON)
 apps/playground/public/xmind-tree.json
+
+# Scripts temporary files
+scripts/*.mjs
+!scripts/convert-xmind.mjs
