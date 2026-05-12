@@ -1,0 +1,17 @@
+[package]
+name = "gpu-mind-core"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+description = "Core scene graph and node model for GPUMind."
+
+[lib]
+crate-type = ["rlib"]
+
+[dependencies]
+slotmap.workspace = true
+glam.workspace = true
+serde.workspace = true
+thiserror.workspace = true
+log.workspace = true

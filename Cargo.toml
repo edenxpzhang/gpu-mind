@@ -1,0 +1,46 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/core",
+    "crates/layout",
+    "crates/geometry",
+    "crates/renderer",
+    "crates/wasm-bindings",
+]
+
+[workspace.package]
+version = "0.0.1"
+edition = "2021"
+license = "MIT"
+authors = ["edenxpzhang"]
+repository = "https://github.com/edenxpzhang/gpu-mind"
+
+[workspace.dependencies]
+# Internal crates
+gpu-mind-core = { path = "crates/core" }
+gpu-mind-layout = { path = "crates/layout" }
+gpu-mind-geometry = { path = "crates/geometry" }
+gpu-mind-renderer = { path = "crates/renderer" }
+
+# Common deps
+slotmap = "1.0"
+glam = { version = "0.29", features = ["bytemuck"] }
+bytemuck = { version = "1.18", features = ["derive"] }
+rstar = "0.12"
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+thiserror = "1.0"
+log = "0.4"
+
+# wasm
+wasm-bindgen = "0.2"
+js-sys = "0.3"
+web-sys = "0.3"
+console_error_panic_hook = "0.1"
+
+[profile.release]
+opt-level = "z"
+lto = true
+codegen-units = 1
+panic = "abort"
+strip = true

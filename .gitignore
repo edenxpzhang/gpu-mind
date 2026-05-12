@@ -1,0 +1,36 @@
+# Node
+node_modules/
+dist/
+*.tsbuildinfo
+.turbo/
+
+# Rust
+target/
+**/*.rs.bk
+Cargo.lock
+
+# WASM build artifacts
+pkg/
+*.wasm
+
+# IDE
+.vscode/
+.idea/
+*.swp
+.DS_Store
+
+# Logs
+*.log
+npm-debug.log*
+pnpm-debug.log*
+
+# Env
+.env
+.env.local
+
+# XMind conversion artifacts
+examples/data/xmind-extracted/
+examples/data/xmind-tree.json
+
+# Playground public (served by Vite, commit the tree JSON)
+apps/playground/public/xmind-tree.json

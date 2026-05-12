@@ -1,0 +1,41 @@
+{
+  "name": "gpu-mind",
+  "version": "0.0.1",
+  "private": true,
+  "description": "GPUMind - The world's fastest mind mapping tool powered by WebGPU + Rust + WASM. Target 60 FPS at 100k nodes.",
+  "license": "MIT",
+  "type": "module",
+  "packageManager": "pnpm@9.0.0",
+  "engines": {
+    "node": ">=18.0.0",
+    "pnpm": ">=9.0.0"
+  },
+  "scripts": {
+    "build:wasm": "pnpm --filter @gpu-mind/core build:wasm",
+    "build": "pnpm -r --filter=./packages/* build",
+    "dev": "pnpm --filter playground dev",
+    "test": "pnpm -r test",
+    "lint": "biome check .",
+    "format": "biome format --write .",
+    "clean": "pnpm -r exec rm -rf dist node_modules && rm -rf node_modules"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^1.9.0",
+    "typescript": "^5.6.0",
+    "vite": "^5.4.0",
+    "vitest": "^2.1.0"
+  },
+  "keywords": [
+    "mindmap",
+    "mind-map",
+    "brainstorm",
+    "thinking",
+    "visual-thinking",
+    "webgpu",
+    "gpu",
+    "rust",
+    "wasm",
+    "high-performance",
+    "gpumind"
+  ]
+}

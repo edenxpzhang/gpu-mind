@@ -1,0 +1,33 @@
+[package]
+name = "gpu-mind-wasm"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+description = "WASM bindings exposing the GPUMind core to JavaScript."
+
+[package.metadata.wasm-pack.profile.release]
+wasm-opt = false
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+gpu-mind-core.workspace = true
+gpu-mind-layout.workspace = true
+gpu-mind-geometry.workspace = true
+gpu-mind-renderer.workspace = true
+
+glam.workspace = true
+bytemuck.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+log.workspace = true
+slotmap.workspace = true
+
+wasm-bindgen.workspace = true
+js-sys.workspace = true
+console_error_panic_hook.workspace = true
+
+[features]
+default = []

@@ -1,0 +1,17 @@
+[package]
+name = "gpu-mind-geometry"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+description = "Geometric primitives, hit-testing, and spatial indices for GPUMind."
+
+[lib]
+crate-type = ["rlib"]
+
+[dependencies]
+gpu-mind-core.workspace = true
+glam.workspace = true
+slotmap.workspace = true
+rstar.workspace = true
+log.workspace = true

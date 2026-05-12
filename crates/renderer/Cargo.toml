@@ -1,0 +1,17 @@
+[package]
+name = "gpu-mind-renderer"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+description = "WebGPU rendering pipeline for GPUMind (data preparation only - actual GPU calls live in TS)."
+
+[lib]
+crate-type = ["rlib"]
+
+[dependencies]
+gpu-mind-core.workspace = true
+gpu-mind-geometry.workspace = true
+glam.workspace = true
+bytemuck.workspace = true
+log.workspace = true
